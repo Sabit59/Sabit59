@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36669619/README.md)
-
 <div align="center">
 
 <img src="assets/hero.svg" alt="Abstract isometric data visualization" width="100%" />
