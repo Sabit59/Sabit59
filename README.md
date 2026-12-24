@@ -1,31 +1,23 @@
+[README.md](https://github.com/user-attachments/files/36816290/README.md)
 
 <div align="center">
-<img src="hero.svg" width="100%" alt="Sabit: data science, analytics and engineering" />
-</div>
 
-## Hi, I'm Sabit 
+<img src="hero.svg" width="100%" alt="Sabit: Data Science undergraduate. Turning data into insight." />
 
-I'm a Data Science undergraduate who uses data to understand real-world problems and build practical solutions. I'm developing skills across the data lifecycle, from querying and exploration to analytical workflows and machine learning.
-
-- Exploring data analytics, statistical thinking and applied machine learning
-- Building a foundation in Python, SQL and data engineering
-- Interested in business and market intelligence, and Bangladesh-focused data research
-- Learning by building projects and documenting the process
+<img src="about.svg" width="100%" alt="About: exploring data analytics and applied ML; building Python, SQL and data engineering skills; interested in business, market and Bangladesh-focused data research; learning through projects" />
 
 <img src="toolkit.svg" width="100%" alt="Toolkit: Python, SQL, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, relational databases, Git, GitHub, Jupyter, VS Code" />
 
-<!-- Nijer project ekhane add korun. Ei comment er baire likhun:
+<!-- Project add korte: ei comment er baire likhun
 ## Selected work
-
 ### [Project name](https://github.com/Sabit59/repo-name)
-One line: what problem it solves.
-`Python` `SQL`
+One line about the project.
 -->
 
 <img src="roadmap.svg" width="100%" alt="Focus path: Python and data analysis, SQL and databases, statistics and visualization, data engineering and ETL, applied machine learning" />
 
-## Contributions in 3D
-
 <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
 
-<div align="center"><sub>Building with data. Learning with purpose.</sub></div>
+<sub>Building with data. Learning with purpose.</sub>
+
+</div>
