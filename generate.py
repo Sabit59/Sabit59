@@ -1,3 +1,4 @@
+
 import xml.dom.minidom as md
 from html import escape
 INK,MUTE,LINE="#F8FAFC","#94A3B8","#22304F"
@@ -26,7 +27,7 @@ def save(name,w,h,body):
     defs+=f"<radialGradient id='glow'><stop stop-color='#2563EB' stop-opacity='.45'/><stop offset='1' stop-color='#2563EB' stop-opacity='0'/></radialGradient>"
     css="<style>.f{animation:f 5s ease-in-out infinite}@keyframes f{50%{transform:translateY(-7px)}}.d{stroke-dasharray:6 10;animation:d 2s linear infinite}@keyframes d{to{stroke-dashoffset:-32}}@media(prefers-reduced-motion:reduce){.f,.d{animation:none}}</style>"
     s=f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {w} {h}'><defs>{defs}</defs>{css}<rect width='{w}' height='{h}' rx='22' fill='url(#bg)' stroke='{LINE}'/>{body}</svg>"
-    md.parseString(s); open(f"assets/{name}.svg","w").write(s)
+    md.parseString(s); open(f"{name}.svg","w").write(s)
 
 # hero
 b="".join(f"<path d='M{450+i*40} 250L{450+i*190} 400' stroke='{LINE}'/>" for i in range(-11,12))
@@ -67,3 +68,13 @@ for i,(n,d) in enumerate(steps):
     b+=panel(478,y-52,380,56,c)+T(498,y-28,n,16,INK,700)+T(498,y-8,d,13,MUTE)
     b+=T(176,y+9,str(i+1),18,INK,800,"middle")
 save("roadmap",900,560,b)
+
+# about
+cards=[("Explore",["Data analytics, statistical","thinking, applied ML"]),("Build",["A foundation in Python, SQL","and data engineering"]),
+ ("Research",["Business and market intelligence,","Bangladesh-focused data"]),("Document",["Learning through practical","projects, step by step"])]
+b=T(32,48,"About me",26,INK,800)+T(32,82,"I use data to understand real-world problems and build practical solutions.",16,MUTE)
+for i,(n,l) in enumerate(cards):
+    x=32+(i%2)*426; y=108+(i//2)*140
+    b+=panel(x,y,402,108,i)+T(x+22,y+40,n,19,C[i][0],800)+T(x+22,y+66,l[0],14)+T(x+22,y+88,l[1],14)
+    b+="<g class='f'>"+iso(x+352,y+66,28,14,22,i)+"</g>"
+save("about",900,400,b)
