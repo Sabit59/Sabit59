@@ -1,6 +1,6 @@
 
 <div align="center">
-<img src="assets/hero.svg" width="100%" alt="Sabit: data science, analytics and engineering" />
+<img src="hero.svg" width="100%" alt="Sabit: data science, analytics and engineering" />
 </div>
 
 ## Hi, I'm Sabit 
@@ -12,7 +12,7 @@ I'm a Data Science undergraduate who uses data to understand real-world problems
 - Interested in business and market intelligence, and Bangladesh-focused data research
 - Learning by building projects and documenting the process
 
-<img src="assets/toolkit.svg" width="100%" alt="Toolkit: Python, SQL, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, relational databases, Git, GitHub, Jupyter, VS Code" />
+<img src="toolkit.svg" width="100%" alt="Toolkit: Python, SQL, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, relational databases, Git, GitHub, Jupyter, VS Code" />
 
 <!-- Nijer project ekhane add korun. Ei comment er baire likhun:
 ## Selected work
@@ -22,7 +22,7 @@ One line: what problem it solves.
 `Python` `SQL`
 -->
 
-<img src="assets/roadmap.svg" width="100%" alt="Focus path: Python and data analysis, SQL and databases, statistics and visualization, data engineering and ETL, applied machine learning" />
+<img src="roadmap.svg" width="100%" alt="Focus path: Python and data analysis, SQL and databases, statistics and visualization, data engineering and ETL, applied machine learning" />
 
 ## Contributions in 3D
 
